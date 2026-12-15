@@ -1,0 +1,25 @@
+# Visual Studio cache and user files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+TestResults/
+
+# NuGet packages and temporary artifacts
+packages/
+*.nupkg
+*.log
+*.tmp
+
+# Keep documentation and generated validation evidence tracked
+!docs/
+!docs/**
